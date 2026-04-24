@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPathify | Login</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <h1>Login</h1>
+    <form id="loginForm" class="login-form" novalidate>
+
+    <label>Email</label>
+    <input type="email" id="email" placeholder="Enter your email">
+    <div class="input-error" id="emailError"></div>
+
+    <label>Password</label>
+    <div class="password-wrapper">
+    <input type="password" id="password" placeholder="Enter your password">
+
+    <span class="toggle-password" onclick="togglePassword()">
+        <i class="fas fa-eye"></i>
+    </span>
+    </div>
+    <div class="input-error" id="passwordError"></div>
+
+    <button type="submit" class="btn btn-login">Login</button>
+    <a class="btn btn-guest" onclick="guestLogin()">Continue as Guest</a>
+    </form>
+        <p>Don't have an account? <a href="register.html">Sign Up</a></p>
+        <p><a href="dashboard.html">Back to Dashboard</a></p>
+    </div>
+    <script src="login.js"></script>
+</body>
+</html>

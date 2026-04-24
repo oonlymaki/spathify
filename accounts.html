@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Accounts</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="accounts.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1 class="title">Accounts Management</h1>
+
+    <input type="text" id="searchInput" placeholder="Search Account..." class="search">
+
+    <div class="table-wrapper">
+    <table>
+        <thead>
+            <tr>
+                <th>First Name</th>
+                <th>Last Name</th>
+                <th>Email</th>
+                <th>Password (Protected)</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="accountsTable"></tbody>
+    </table>
+</div>
+
+    <a href="menu.html" class="back">Back</a>
+</div>
+<div id="passwordModal" class="modal">
+    <div class="modal-box">
+
+        <h3>Update Password</h3>
+        <p id="modalEmail"></p>
+
+        <div class="password-wrapper">
+            <input type="password" id="newPassword" placeholder="New Password">
+
+            <span class="toggle-password" onclick="toggleModalPassword()">
+                <i class="fas fa-eye"></i>
+            </span>
+        </div>
+
+        <div id="modalError" class="modal-error"></div>
+
+        <div class="modal-actions">
+            <button onclick="updatePassword()">Save</button>
+            <button onclick="closeModal()">Cancel</button>
+        </div>
+
+    </div>
+</div>
+
+<script src="accounts.js"></script>
+</body>
+</html>

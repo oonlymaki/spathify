@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPathify - Access Dashboard</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="dashboard.css">
+    
+</head>
+<body>
+
+    <div class="page-container">
+        <div class="glass-panel">
+            <div class="hero-logo-icon-wrapper">
+                <img src="headerlogo.png" alt="Logo" class="hero-logo-img">
+            </div>
+            <h1 class="title-glow">Welcome to SPathify</h1>
+            <h2>Choose how to access:</h2>
+
+            <div class="access-btn-group">
+
+    <button class="btn-access btn-cyan" onclick="goToLogin()">
+        <i class="fas fa-user"></i> Login
+    </button>
+
+    <button class="btn-access btn-purple" onclick="window.location.href='register.html'">
+        <i class="fas fa-user-plus"></i> Sign Up
+    </button>
+
+    <button class="btn-access btn-blue" onclick="guestLogin()">
+        <i class="fas fa-key"></i> Guest Mode
+    </button>
+
+</div>
+
+<p><a href="home.html">Back to Homepage</a></p>
+        </div>
+    </div>
+    </div>
+<script>
+function guestLogin() {
+    localStorage.setItem("user_session", JSON.stringify({
+        guest: true,
+        role: "guest"
+    }));
+
+    window.location.href = "menu.html";
+}
+
+function goToLogin() {
+    const user = JSON.parse(localStorage.getItem("user_session"));
+
+    if (user) {
+        window.location.href = "menu.html";
+    } else {
+        window.location.href = "login.html";
+    }
+}
+</script>
+
+</body>
+</html>

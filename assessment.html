@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPathify | Assessment</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assessment.css">
+</head>
+<body>
+    <div class="app-wrapper">
+        <div class="card">
+            <div class="logo">SPathify</div>
+            <div class="progress-wrap">
+                <div class="progress-label">
+                    <span>Question <span id="q-number">1</span></span>
+                    <span id="q-percent">0%</span>
+                </div>
+                <div class="progress-bar-track">
+                    <div class="progress-bar-fill" id="progress-fill" style="width:5%"></div>
+                </div>
+            </div>
+            <p class="q-text" id="question-text"></p>
+            <div id="choices"></div>
+            <div class="nav-row">
+                <button class="btn btn-outline" onclick="goBack()">← Back</button>
+                <button class="btn btn-cyan" onclick="nextQuestion()">Next →</button>
+            </div>
+        </div>
+    </div>
+    <script src="assessment.js"></script>
+</body>
+</html>

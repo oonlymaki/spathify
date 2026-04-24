@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPathify</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <link rel="stylesheet" href="home.css">
+</head>
+
+<body>
+
+    <div class="page-container">
+
+        <nav class="navbar">
+            <div class="logo-group">
+                <img src="headerlogo.png" alt="Logo" class="nav-logo-img">
+                <span class="brand-name">SPathify</span>
+            </div>
+            <ul class="nav-links">
+                     <li><a href="#about">About</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#how">How It Works</a></li>
+                <li><a href="#login" class="nav-login">Login</a></li>
+            </ul>
+        </nav>
+
+        <header class="hero">
+            <div class="hero-content">
+            <div class="hero-logo-icon-wrapper">
+            <img src="headerlogo.png" alt="Logo" class="hero-logo-img">
+            </div>
+            <h1 class="hero-brand-name">SPathify</h1>
+            <p class="tagline">Smart Career Paths</p>
+            <button class="btn btn-start" onclick="window.location.href='dashboard.html'">Start</button>
+            </div>
+        </header>
+
+        <main class="main-content">
+
+            <section id="about" class="block block-blue">
+                <h2 class="block-title">About SPathify</h2>
+                <div class="block-body">
+                    <p>SPathify is an AI-powered platform designed to provide smart, tailored career recommendations to students and professionals. Discover your perfect path today!</p>
+                </div>
+            </section>
+
+            <section id="features" class="block block-blue">
+                <h2 class="block-title">Key Features</h2>
+                <div class="feature-grid block-body">
+                    <div class="feature-card">
+                        <i class="fas fa-chart-line feature-icon"></i>
+                        <h3>Smart Assessment</h3>
+                        <p>Take a quick, data-driven assessment of your skills and interests.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-users-cog feature-icon"></i>
+                        <h3>Personalized Recommendations</h3>
+                        <p>Receive an instant report of the best-fitting career paths.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-briefcase feature-icon"></i>
+                        <h3>Career Insights</h3>
+                        <p>Explore detailed job descriptions, salary data, and growth opportunities.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="how" class="block block-blue">
+                <h2 class="block-title">How It Works</h2>
+                <div class="steps-container block-body">
+                    <div class="step">
+                        <div class="step-num">1</div>
+                        <i class="fas fa-user-circle step-icon"></i>
+                        <h3>Register</h3>
+                        <p>Create an account to save your results.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-num">2</div>
+                        <i class="fas fa-marker step-icon"></i>
+                        <h3>Complete Assessment</h3>
+                        <p>Answer key questions about your background and preferences.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-num">3</div>
+                        <i class="fas fa-map-marked-alt step-icon"></i>
+                        <h3>Get Your Path</h3>
+                        <p>Unlock your personal career recommendations.</p>
+                    </div>
+                   </div>
+            </section>
+            <section id="login" class="block block-blue">
+    <h2 class="block-title">Login / Sign In</h2>
+    <div class="login-group block-body">
+        <a href="login.html" class="btn btn-login-large">
+            <i class="fas fa-sign-in-alt"></i> Login
+        </a>
+        <a href="register.html" class="btn btn-signup-large">
+            <i class="fas fa-user-plus"></i> Sign Up
+        </a>
+    </div>
+</section>
+        </main>
+       <footer class="footer">
+    <div class="footer-content">
+        <p>
+            © 2026 SPathify. All rights reserved. |
+            <a href="#" onclick="openModal('terms')">Terms of Service</a> |
+            <a href="#" onclick="openModal('privacy')">Privacy Policy</a>
+        </p>
+    </div>
+</footer>
+    </div>
+    <!-- MODAL BACKDROP -->
+<div id="modal" class="modal">
+    <div class="modal-box">
+
+        <span class="close" onclick="closeModal()">&times;</span>
+
+        <h2 id="modal-title"></h2>
+
+        <div id="modal-content"></div>
+
+    </div>
+</div>
+
+<script>
+function openModal(type) {
+    const modal = document.getElementById("modal");
+    const title = document.getElementById("modal-title");
+    const content = document.getElementById("modal-content");
+
+    if (type === "privacy") {
+        content.innerHTML = `
+        <div class="pp-container">
+
+            <div class="pp-header">
+                <div class="pp-icon">🔒</div>
+                <h2>Privacy Policy</h2>
+                <p class="pp-sub">
+                    At <b>SPathify</b>, your privacy matters. We keep your data safe and transparent.
+                </p>
+            </div>
+
+            <div class="pp-divider"></div>
+
+            <div class="pp-card">
+                <h3>📊 Information We Collect</h3>
+                <ul>
+                    <li>🧠 Assessment answers (skills & interests)</li>
+                    <li>👤 Basic account info (if registered)</li>
+                </ul>
+            </div>
+
+            <div class="pp-card">
+                <h3>⚙️ How We Use It</h3>
+                <ul>
+                    <li>🎯 Career recommendations</li>
+                    <li>📈 Improve system accuracy</li>
+                    <li>💾 Save user progress</li>
+                </ul>
+            </div>
+
+            <div class="pp-card highlight">
+                <h3>🛡️ Data Storage</h3>
+                <p>Your data is stored locally or securely depending on your setup.</p>
+                <ul>
+                    <li>📍 No hidden tracking</li>
+                </ul>
+            </div>
+
+            <div class="pp-card">
+                <h3>🚫 Data Sharing</h3>
+                <p>We NEVER sell or share your personal data.</p>
+            </div>
+
+            <div class="pp-footer">
+                ✦ We use your data only to guide your career path.
+            </div>
+
+        </div>
+        `;
+    }
+
+    else if (type === "terms") {
+        content.innerHTML = `
+        <div class="pp-container">
+
+            <div class="pp-header">
+                <div class="pp-icon">📄</div>
+                <h2>Terms of Service</h2>
+                <p class="pp-sub">
+                    By using <b>SPathify</b>, you agree to these terms.
+                </p>
+            </div>
+
+            <div class="pp-divider"></div>
+
+            <div class="pp-card">
+                <h3>📌 Use of Service</h3>
+                <ul>
+                    <li>🎓 For personal & educational use only</li>
+                    <li>🚫 No illegal or harmful usage</li>
+                </ul>
+            </div>
+
+            <div class="pp-card">
+                <h3>👤 User Responsibility</h3>
+                <ul>
+                    <li>✔️ Provide honest answers</li>
+                    <li>🔒 Keep your account secure</li>
+                    <li>🚫 No system abuse</li>
+                </ul>
+            </div>
+
+            <div class="pp-card highlight">
+                <h3>📊 Disclaimer</h3>
+                <p>
+                    Career results are based on algorithms, not guarantees.
+                </p>
+                <ul>
+                    <li>💼 No job guarantee</li>
+                    <li>📉 Results may vary</li>
+                </ul>
+            </div>
+
+            <div class="pp-card">
+                <h3>⚖️ Limitation</h3>
+                <p>SPathify is not responsible for decisions based on results.</p>
+            </div>
+
+            <div class="pp-footer">
+                ✦ Use SPathify responsibly and wisely.
+            </div>
+
+        </div>
+        `;
+    }
+
+    modal.style.display = "flex";
+}
+
+function closeModal() {
+    document.getElementById("modal").style.display = "none";
+}
+
+window.onclick = function(e) {
+    const modal = document.getElementById("modal");
+    if (e.target === modal) {
+        modal.style.display = "none";
+    }
+};
+</script>
+
+</body>
+</html>
